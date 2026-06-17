@@ -314,6 +314,7 @@ It also helps if your contract
 - has a short or no notice period.
 
 There are a lot of myths and ambiguities around IR35 among contractors, so use your own judgement or test your contract agains [this gov.uk questionnaire](https://www.gov.uk/guidance/check-employment-status-for-tax), or consult a professional if you're in doubt. I have not used them myself, but a few people have recommended www.ipse.co.uk. Among other things, they provide IR35 compliant contract templates and [tax investigations insurance](https://www.ipse.co.uk/advice/ir35-insurance), which is helpful if you get categorised inside IR35 after an HMRC investigation.
+For a rough take-home comparison after you already know the contract scenario, I also maintain [Mini-Tools.uk IR35 Calculator](https://mini-tools.uk/ir35). It compares inside IR35 umbrella-style pay with outside IR35 limited company assumptions and is meant as an estimate, not an IR35 status decision.
 
 # Epilogue
 
